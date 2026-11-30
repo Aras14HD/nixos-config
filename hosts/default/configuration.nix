@@ -235,6 +235,7 @@
       mpv
       vlc
       itch
+      antigravity-cli
     ];
     shell = pkgs.nushell;
   };
