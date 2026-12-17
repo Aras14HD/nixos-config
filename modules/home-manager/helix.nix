@@ -1,6 +1,7 @@
-{...}:
+{pkgs, ...}:
 {
   programs.helix = {
+    package = pkgs.steelix;
     settings = {
       theme = "ayu_evolve";
       editor = {
