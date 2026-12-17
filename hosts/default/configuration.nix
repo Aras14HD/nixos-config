@@ -323,7 +323,9 @@
     man-pages-posix
     wget
     fastfetch
-    helix
+    steelix
+    steel
+    steel-language-server
     pciutils
     android-tools
     usbutils
